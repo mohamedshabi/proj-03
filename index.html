@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="turn">
+            <div class="choose">
+                <div class="turn1">X</div>
+                <div class="turn2">O</div>
+            </div>
+        </div>
+
+        <div id="turnText"></div>
+
+        <div class="board" id="gameboard">
+            <div class="boxes" data-index="0"></div>
+            <div class="boxes" data-index="1"></div>
+            <div class="boxes" data-index="2"></div>
+            <div class="boxes" data-index="3"></div>
+            <div class="boxes" data-index="4"></div>
+            <div class="boxes" data-index="5"></div>
+            <div class="boxes" data-index="6"></div>
+            <div class="boxes" data-index="7"></div>
+            <div class="boxes" data-index="8"></div>
+        </div>
+        <p id="status" style="display: none;">Winner <span id="result"></span></p>
+        <button id="reset">Restart</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
